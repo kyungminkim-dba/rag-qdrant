@@ -1,0 +1,4 @@
+USER-SUPPLIED VALUES:
+persistence:
+  size: 1Gi
+replicaCount: 1
